@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Menu | Grove & Gather</title>
+
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <h2>Grove & Gather</h2>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Menu Heading -->
+    <header class="menu-header">
+        <h1>Our Menu</h1>
+        <p>Freshly brewed happiness, served every day.</p>
+    </header>
+
+    <!-- Menu Categories -->
+    <section class="menu-section">
+
+        <div class="menu-filters">
+            <button onclick="filterMenu('all')">All</button>
+            <button onclick="filterMenu('coffee')">Coffee</button>
+            <button onclick="filterMenu('snacks')">Snacks</button>
+            <button onclick="filterMenu('desserts')">Desserts</button>
+        </div>
+
+        <!-- Menu Items -->
+        <div class="menu-container">
+
+            <div class="menu-card" data-category="coffee">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500"
+                     alt="Coffee">
+                <h3>Cappuccino</h3>
+                <p>Rich espresso with steamed milk.</p>
+                <h4>₹140</h4>
+            </div>
+
+            <div class="menu-card" data-category="coffee">
+                <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=500"
+                     alt="Coffee">
+                <h3>Cold Coffee</h3>
+                <p>Chilled coffee with creamy milk.</p>
+                <h4>₹160</h4>
+            </div>
+
+            <div class="menu-card" data-category="snacks">
+                <img src="https://images.unsplash.com/photo-1553909489-cd47e0ef937f?w=500"
+                     alt="Sandwich">
+                <h3>Veg Sandwich</h3>
+                <p>Fresh vegetables with delicious filling.</p>
+                <h4>₹120</h4>
+            </div>
+
+            <div class="menu-card" data-category="desserts">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500"
+                     alt="Chocolate cake">
+                <h3>Chocolate Cake</h3>
+                <p>Soft and rich chocolate dessert.</p>
+                <h4>₹180</h4>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2027 Grove & Gather. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/menu.js"></script>
+
+</body>
+</html>
